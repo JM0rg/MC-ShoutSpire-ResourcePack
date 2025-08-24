@@ -1,0 +1,19 @@
+{
+  "model": {
+    "type": "select",
+    "property": "custom_model_data",
+    "cases": [
+      {
+        "when": "gold_coin",
+        "model": {
+          "type": "model",
+          "model": "item/gold_coin"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "model", 
+      "model": "item/gold_nugget"
+    }
+  }
+}
